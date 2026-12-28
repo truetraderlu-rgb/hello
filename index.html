@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김혜인 교육생 자기소개 포스터</title>
+<style>
+  :root {
+    --bg: #f6eedf;
+    --card: #fffdf6;
+    --text: #1f1b16;
+    --muted: #4b4238;
+    --line: #1f1b16;
+    --accent: #e04b2f;
+    --accent-soft: #f2c14e;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    background-image: radial-gradient(rgba(31, 27, 22, 0.06) 0.7px, transparent 0.7px);
+    background-size: 7px 7px;
+    color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+    font-size: clamp(20px, 1.45vw, 28px);
+    line-height: 1.5;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 1780px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 26px 40px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;
+  }
+
+  header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 32px;
+    padding-bottom: 24px;
+    border-bottom: 4px solid var(--text);
+  }
+
+  .eyebrow {
+    margin: 0 0 8px;
+    font-size: clamp(14px, 1.1vw, 20px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: var(--text);
+  }
+
+  .sec-mark {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 2px 9px;
+    border: 3px solid var(--text);
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fffdf6;
+    font-size: 0.9em;
+    letter-spacing: 0;
+    transform: rotate(-3deg);
+  }
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(72px, 10vw, 150px);
+    line-height: 0.9;
+    letter-spacing: -3px;
+    font-weight: 900;
+    color: var(--accent);
+    -webkit-text-stroke: 4px var(--text);
+    paint-order: stroke fill;
+  }
+
+  .lead {
+    margin: 0;
+    font-size: clamp(20px, 1.9vw, 34px);
+    font-weight: 800;
+  }
+
+  .photo-stack {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+  }
+
+  .profile {
+    display: block;
+    width: clamp(190px, 16vw, 280px);
+    height: clamp(190px, 16vw, 280px);
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--text);
+    background: var(--accent-soft);
+    box-shadow: 12px 12px 0 var(--accent);
+    transform: rotate(-2deg);
+  }
+
+  .sidekick {
+    width: clamp(100px, 10vw, 170px);
+    height: auto;
+    transform: translateY(16px);
+    filter: drop-shadow(5px 7px 0 rgba(31, 27, 22, 0.18));
+  }
+
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+    gap: 28px;
+    align-items: start;
+  }
+
+  section {
+    margin: 0;
+  }
+
+  section h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 14px;
+    font-size: clamp(24px, 2.1vw, 38px);
+    line-height: 1.15;
+    font-weight: 900;
+    letter-spacing: -1px;
+  }
+
+  section h2 .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 46px;
+    height: 46px;
+    border: 3px solid var(--text);
+    border-radius: 12px;
+    background: var(--accent-soft);
+    color: var(--text);
+    font-size: 20px;
+    font-weight: 900;
+    transform: rotate(-4deg);
+  }
+
+  .experience h2 {
+    margin-bottom: 12px;
+  }
+
+  .exp-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .exp-list li {
+    position: relative;
+    margin: 0;
+    padding: 12px 0 14px 30px;
+    border-bottom: 3px dashed rgba(31, 27, 22, 0.35);
+    font-size: clamp(19px, 1.5vw, 28px);
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .exp-list li::before {
+    content: "★";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    color: var(--accent);
+    font-size: 1.1em;
+    font-weight: 900;
+  }
+
+  .exp-list li.highlight {
+    margin: 14px 0 2px;
+    padding: 16px 18px 16px 48px;
+    border: 3px solid var(--text);
+    border-radius: 14px;
+    background: var(--accent-soft);
+    box-shadow: 6px 6px 0 var(--text);
+    font-size: clamp(21px, 1.65vw, 31px);
+    font-weight: 900;
+  }
+
+  .exp-list li.highlight::before {
+    top: 18px;
+  }
+
+  .tag {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 2px 9px;
+    border: 2px solid var(--text);
+    border-radius: 6px;
+    background: var(--text);
+    color: var(--bg);
+    font-size: 0.72em;
+    vertical-align: 2px;
+  }
+
+  .side {
+    display: grid;
+    gap: 16px;
+    align-content: start;
+  }
+
+  .side section {
+    padding: 14px 20px 16px;
+    border: 3px solid var(--text);
+    border-radius: 18px;
+    background: var(--card);
+    box-shadow: 5px 5px 0 var(--text);
+  }
+
+  .side .ai {
+    background: #ffe3a3;
+  }
+
+  .side .app {
+    background: #dcebe4;
+  }
+
+  .side section p {
+    margin: 0;
+    font-size: clamp(18px, 1.4vw, 26px);
+    font-weight: 800;
+    line-height: 1.45;
+  }
+
+  @media (max-width: 900px) {
+    .page { padding: 20px; }
+    header { grid-template-columns: 1fr; }
+    .photo-stack { justify-content: flex-start; }
+    main { grid-template-columns: 1fr; }
+  }
+
+  @media (max-height: 820px) and (min-aspect-ratio: 16/9) {
+    .page { padding: 14px 28px; gap: 12px; }
+    header { padding-bottom: 16px; }
+    .profile { width: 200px; height: 200px; }
+    .sidekick { width: 115px; }
+    main { gap: 16px; }
+    .side section { padding: 10px 16px 12px; }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="title-block">
+        <p class="eyebrow"><span class="sec-mark">01</span>이름과 소개</p>
+        <h1>김혜인</h1>
+        <p class="lead">안녕하세요! 다양한 경험을 쌓아 온 ENFJ 수강생입니다.</p>
+      </div>
+      <div class="photo-stack">
+        <img class="profile" src="profile.jpg.jpg" alt="김혜인 프로필 사진">
+        <svg class="sidekick" viewBox="0 0 160 160" role="img" aria-label="귀여운 강아지 캐릭터">
+          <ellipse cx="86" cy="132" rx="44" ry="10" fill="rgba(31, 27, 22, 0.14)"/>
+          <ellipse cx="86" cy="112" rx="40" ry="22" fill="#e8b98a"/>
+          <ellipse cx="66" cy="130" rx="12" ry="8" fill="#c98d5f"/>
+          <ellipse cx="106" cy="130" rx="12" ry="8" fill="#c98d5f"/>
+          <circle cx="86" cy="82" r="40" fill="#f4d3b0"/>
+          <path d="M58 58c-16-16-18-44-4-58 16 12 22 34 16 56z" fill="#2b2622"/>
+          <path d="M114 58c16-16 18-44 4-58-16 12-22 34-16 56z" fill="#2b2622"/>
+          <circle cx="74" cy="78" r="6" fill="#1f1b16"/>
+          <circle cx="98" cy="78" r="6" fill="#1f1b16"/>
+          <ellipse cx="86" cy="100" rx="10" ry="7" fill="#1f1b16"/>
+          <path d="M80 112q6 9 12 0" fill="none" stroke="#1f1b16" stroke-width="4" stroke-linecap="round"/>
+          <path d="M70 122q16 14 32 0" fill="none" stroke="#e04b2f" stroke-width="10" stroke-linecap="round"/>
+          <circle cx="112" cy="132" r="8" fill="#f2c14e" stroke="#1f1b16" stroke-width="3"/>
+        </svg>
+      </div>
+    </header>
+
+    <main>
+      <section class="experience">
+        <h2><span class="num">2</span>주요 경험</h2>
+        <ol class="exp-list">
+          <li>이커머스 시장 선점 및 카테고리 1위 달성</li>
+          <li>회계 지식을 활용한 기업 ERP 도입 지원</li>
+          <li>비영리법인 설립 업무 진행</li>
+          <li>사업계획서를 작성해 정부 지원사업 선정</li>
+          <li>행사 기획, 운영 및 국회 방문</li>
+          <li class="highlight"><span class="tag">핵심</span>AI를 활용한 행정 문서 업무 자동화 기획·구현</li>
+        </ol>
+      </section>
+
+      <div class="side">
+        <section class="strength">
+          <h2><span class="num">3</span>나의 강점</h2>
+          <p>문서 작성과 시장조사에 강점이 있으며, 특히 현장조사에 자신 있어요!</p>
+        </section>
+        <section class="ai">
+          <h2><span class="num">4</span>AI에게 맡기고 싶은 일</h2>
+          <p>반복적인 업무는 모두 AI에게, 기획과 의사결정은 제가!</p>
+        </section>
+        <section class="app">
+          <h2><span class="num">5</span>만들고 싶은 앱</h2>
+          <p>어르신들을 위한 복지·일자리 통합 정보 서비스 앱</p>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
