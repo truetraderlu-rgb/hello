@@ -6,118 +6,71 @@
 <title>김혜인 교육생 자기소개 포스터</title>
 <style>
   :root {
-    --bg: #f6eedf;
-    --card: #fffdf6;
-    --text: #1f1b16;
-    --muted: #4b4238;
-    --line: #1f1b16;
-    --accent: #e04b2f;
-    --accent-soft: #f2c14e;
+    --bg: #0a0a0b;
+    --ink: #f4f1ea;
+    --muted: #9b988f;
+    --accent: #ff5a1f;
+    --line: rgba(244, 241, 234, 0.18);
   }
 
   * { box-sizing: border-box; }
 
   body {
     margin: 0;
-    min-height: 100vh;
     background-color: var(--bg);
-    background-image: radial-gradient(rgba(31, 27, 22, 0.06) 0.7px, transparent 0.7px);
-    background-size: 7px 7px;
-    color: var(--text);
-    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
-    font-size: clamp(20px, 1.45vw, 28px);
-    line-height: 1.5;
+    color: var(--ink);
+    font-family: "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
   }
 
   .page {
     width: 100%;
-    max-width: 1780px;
-    min-height: 100vh;
+    max-width: 1080px;
     margin: 0 auto;
-    padding: 26px 40px 32px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 22px;
+    padding: 64px 40px 88px;
   }
 
   header {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 32px;
-    padding-bottom: 24px;
-    border-bottom: 4px solid var(--text);
+    padding: 0 0 44px;
+    border-bottom: 4px solid var(--ink);
   }
 
   .eyebrow {
-    margin: 0 0 8px;
-    font-size: clamp(14px, 1.1vw, 20px);
-    font-weight: 900;
-    letter-spacing: 2px;
-    color: var(--text);
+    margin: 0 0 22px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--accent);
   }
 
   .sec-mark {
-    display: inline-block;
-    margin-right: 8px;
-    padding: 2px 9px;
-    border: 3px solid var(--text);
-    border-radius: 8px;
-    background: var(--accent);
-    color: #fffdf6;
-    font-size: 0.9em;
-    letter-spacing: 0;
-    transform: rotate(-3deg);
+    margin-right: 12px;
   }
 
   h1 {
-    margin: 0 0 8px;
-    font-size: clamp(72px, 10vw, 150px);
-    line-height: 0.9;
-    letter-spacing: -3px;
-    font-weight: 900;
-    color: var(--accent);
-    -webkit-text-stroke: 4px var(--text);
-    paint-order: stroke fill;
+    margin: 0 0 20px;
+    font-size: clamp(64px, 12vw, 148px);
+    line-height: 0.88;
+    font-weight: 800;
+    letter-spacing: -0.045em;
   }
 
   .lead {
     margin: 0;
-    font-size: clamp(20px, 1.9vw, 34px);
-    font-weight: 800;
-  }
-
-  .photo-stack {
-    display: flex;
-    align-items: flex-end;
-    gap: 4px;
-  }
-
-  .profile {
-    display: block;
-    width: clamp(190px, 16vw, 280px);
-    height: clamp(190px, 16vw, 280px);
-    border-radius: 50%;
-    object-fit: cover;
-    border: 6px solid var(--text);
-    background: var(--accent-soft);
-    box-shadow: 12px 12px 0 var(--accent);
-    transform: rotate(-2deg);
-  }
-
-  .sidekick {
-    width: clamp(100px, 10vw, 170px);
-    height: auto;
-    transform: translateY(16px);
-    filter: drop-shadow(5px 7px 0 rgba(31, 27, 22, 0.18));
+    max-width: 32ch;
+    font-size: clamp(19px, 2vw, 28px);
+    line-height: 1.5;
+    color: var(--muted);
   }
 
   main {
     display: grid;
-    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
-    gap: 28px;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+    gap: 56px;
     align-items: start;
+    padding-top: 48px;
   }
 
   section {
@@ -126,33 +79,19 @@
 
   section h2 {
     display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0 0 14px;
-    font-size: clamp(24px, 2.1vw, 38px);
-    line-height: 1.15;
-    font-weight: 900;
-    letter-spacing: -1px;
+    align-items: baseline;
+    gap: 14px;
+    margin: 0 0 22px;
+    font-size: clamp(22px, 2.4vw, 34px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
   }
 
   section h2 .num {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex: 0 0 auto;
-    width: 46px;
-    height: 46px;
-    border: 3px solid var(--text);
-    border-radius: 12px;
-    background: var(--accent-soft);
-    color: var(--text);
-    font-size: 20px;
-    font-weight: 900;
-    transform: rotate(-4deg);
-  }
-
-  .experience h2 {
-    margin-bottom: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--accent);
   }
 
   .exp-list {
@@ -162,107 +101,82 @@
   }
 
   .exp-list li {
-    position: relative;
     margin: 0;
-    padding: 12px 0 14px 30px;
-    border-bottom: 3px dashed rgba(31, 27, 22, 0.35);
-    font-size: clamp(19px, 1.5vw, 28px);
-    font-weight: 700;
-    line-height: 1.4;
+    padding: 16px 0;
+    border-top: 1px solid var(--line);
+    font-size: clamp(17px, 1.5vw, 22px);
+    font-weight: 500;
   }
 
-  .exp-list li::before {
-    content: "★";
-    position: absolute;
-    left: 0;
-    top: 10px;
-    color: var(--accent);
-    font-size: 1.1em;
-    font-weight: 900;
+  .exp-list li:last-child {
+    border-bottom: 1px solid var(--line);
   }
 
   .exp-list li.highlight {
-    margin: 14px 0 2px;
-    padding: 16px 18px 16px 48px;
-    border: 3px solid var(--text);
-    border-radius: 14px;
-    background: var(--accent-soft);
-    box-shadow: 6px 6px 0 var(--text);
-    font-size: clamp(21px, 1.65vw, 31px);
-    font-weight: 900;
-  }
-
-  .exp-list li.highlight::before {
-    top: 18px;
+    margin: 24px 0 0;
+    padding: 20px;
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: 800;
   }
 
   .tag {
     display: inline-block;
-    margin-right: 8px;
-    padding: 2px 9px;
-    border: 2px solid var(--text);
-    border-radius: 6px;
-    background: var(--text);
-    color: var(--bg);
-    font-size: 0.72em;
-    vertical-align: 2px;
+    margin-right: 10px;
+    padding: 3px 9px;
+    background: var(--bg);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
   }
 
   .side {
     display: grid;
-    gap: 16px;
+    gap: 34px;
     align-content: start;
   }
 
   .side section {
-    padding: 14px 20px 16px;
-    border: 3px solid var(--text);
-    border-radius: 18px;
-    background: var(--card);
-    box-shadow: 5px 5px 0 var(--text);
+    margin: 0;
+    padding: 0;
+    border: 0;
   }
 
-  .side .ai {
-    background: #ffe3a3;
-  }
-
-  .side .app {
-    background: #dcebe4;
+  .side section h2 {
+    margin-bottom: 12px;
+    font-size: 20px;
   }
 
   .side section p {
     margin: 0;
-    font-size: clamp(18px, 1.4vw, 26px);
-    font-weight: 800;
-    line-height: 1.45;
+    max-width: 30ch;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--muted);
   }
 
-  @media (max-width: 900px) {
-    .page { padding: 20px; }
-    header { grid-template-columns: 1fr; }
-    .photo-stack { justify-content: flex-start; }
-    main { grid-template-columns: 1fr; }
+  .page > p {
+    margin: 64px 0 0;
+    padding-top: 24px;
+    border-top: 4px solid var(--accent);
+    font-size: 16px;
+    color: var(--ink);
   }
 
-  @media (max-height: 820px) and (min-aspect-ratio: 16/9) {
-    .page { padding: 14px 28px; gap: 12px; }
-    header { padding-bottom: 16px; }
-    .profile { width: 200px; height: 200px; }
-    .sidekick { width: 115px; }
-    main { gap: 16px; }
-    .side section { padding: 10px 16px 12px; }
+  @media (max-width: 860px) {
+    .page { padding: 44px 22px 72px; }
+    main { grid-template-columns: 1fr; gap: 40px; padding-top: 36px; }
+    h1 { font-size: clamp(52px, 18vw, 96px); }
   }
 </style>
 </head>
 <body>
   <div class="page">
     <header>
-      <div class="title-block">
-        <p class="eyebrow"><span class="sec-mark">01</span>이름과 소개</p>
-        <h1>김혜인</h1>
-        <p class="lead">안녕하세요! 다양한 경험을 쌓아 온 ENFJ 수강생입니다.</p>
-      </div>
-      
+      <p class="eyebrow"><span class="sec-mark">01</span>이름과 소개</p>
+      <h1>김혜인</h1>
+      <p class="lead">안녕하세요! 다양한 경험을 쌓아 온 ENFJ 수강생입니다.</p>
     </header>
 
     <main>
@@ -293,7 +207,8 @@
         </section>
       </div>
     </main>
+
+    <p>라멘 먹고싶다 맛있는 밥 먹자</p>
   </div>
-  <p>라멘 먹고싶다 맛있는 밥 먹자</p>
 </body>
 </html>
